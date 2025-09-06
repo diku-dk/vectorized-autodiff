@@ -42,4 +42,4 @@ parallel_workers: forward_parallel.cpp
 build: reverse forward forward_novec forward_gradlen
 
 clean:
-	rm primal_build_* forward_build_* reverse_build_* parallel_build_*
+	rm -f primal_build_* forward_build_* reverse_build_* parallel_build_*
